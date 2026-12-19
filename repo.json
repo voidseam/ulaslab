@@ -3,7 +3,7 @@
     "Author": "Ulasp",
     "Name": "AutoCutsceneVoice",
     "InternalName": "AutoCutsceneVoice",
-    "AssemblyVersion": "0.3.1.0",
+    "AssemblyVersion": "0.3.2.0",
     "Description": "Automatically changes the game's cutscene voice language when entering configured trials and raids, then restores the default language when leaving.",
     "Punchline": "Automatically changes cutscene voice language by duty.",
     "RepoUrl": "https://github.com/voidseam/AutoCutsceneVoice",
@@ -11,9 +11,9 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/voidseam/AutoCutsceneVoice/releases/download/v0.2.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/voidseam/AutoCutsceneVoice/releases/download/v0.2.0.0/latest.zip",
-    "LastUpdate": "1783034280"
+    "DownloadLinkInstall": "https://github.com/voidseam/AutoCutsceneVoice/releases/download/v0.3.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/voidseam/AutoCutsceneVoice/releases/download/v0.3.2.0/latest.zip",
+    "LastUpdate": "1797707119"
   },
   {
     "Author": "Ulasp",
@@ -42,7 +42,7 @@
     "Author": "Ulasp",
     "Name": "Repository Manager",
     "InternalName": "RepoCleaner",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.1.0",
     "Description": "Shows which custom plugin repositories none of your installed plugins came from, and removes the ones you pick. Everything you remove is kept in a list, so you can find it or restore it later.",
     "Punchline": "Clean up the plugin repositories you no longer use.",
     "RepoUrl": "https://github.com/voidseam/RepoCleaner",
@@ -56,8 +56,8 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/voidseam/RepoCleaner/releases/download/v0.1.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/voidseam/RepoCleaner/releases/download/v0.1.0.0/latest.zip",
-    "LastUpdate": "1797669604"
+    "DownloadLinkInstall": "https://github.com/voidseam/RepoCleaner/releases/download/v0.1.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/voidseam/RepoCleaner/releases/download/v0.1.1.0/latest.zip",
+    "LastUpdate": "1797707119"
   }
 ]
