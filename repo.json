@@ -59,5 +59,28 @@
     "DownloadLinkInstall": "https://github.com/voidseam/RepoCleaner/releases/download/v0.1.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/voidseam/RepoCleaner/releases/download/v0.1.1.0/latest.zip",
     "LastUpdate": "1797707119"
+  },
+  {
+    "Author": "Ulasp",
+    "Name": "UMO - Ulasp's Mod Organizer",
+    "InternalName": "UlaspModOrganizer",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Looks at what each mod changes and suggests a folder for it, using your own folders and rules. Nothing moves until you apply it. Save the order of your mods as templates and switch between them. Only the folders and separators in Penumbra's mod list change: your mod files and settings are never touched.",
+    "Punchline": "Sort your Penumbra mods into folders, and go back whenever you want.",
+    "RepoUrl": "https://github.com/voidseam/UlaspModOrganizer",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "penumbra",
+      "mods",
+      "folders",
+      "sort",
+      "organize"
+    ],
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/voidseam/UlaspModOrganizer/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/voidseam/UlaspModOrganizer/releases/download/v0.1.0.0/latest.zip",
+    "LastUpdate": "1797720761"
   }
 ]
