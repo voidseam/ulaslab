@@ -3,7 +3,7 @@
     "Author": "Ulasp",
     "Name": "AutoCutsceneVoice",
     "InternalName": "AutoCutsceneVoice",
-    "AssemblyVersion": "0.3.2.0",
+    "AssemblyVersion": "0.3.3.0",
     "Description": "Automatically changes the game's cutscene voice language when entering configured trials and raids, then restores the default language when leaving.",
     "Punchline": "Automatically changes cutscene voice language by duty.",
     "RepoUrl": "https://github.com/voidseam/AutoCutsceneVoice",
@@ -11,15 +11,15 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/voidseam/AutoCutsceneVoice/releases/download/v0.3.2.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/voidseam/AutoCutsceneVoice/releases/download/v0.3.2.0/latest.zip",
-    "LastUpdate": "1797707119"
+    "DownloadLinkInstall": "https://github.com/voidseam/AutoCutsceneVoice/releases/download/v0.3.3.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/voidseam/AutoCutsceneVoice/releases/download/v0.3.3.0/latest.zip",
+    "LastUpdate": "1797724776"
   },
   {
     "Author": "Ulasp",
     "Name": "DressUpWFriends",
     "InternalName": "DressUpWFriends",
-    "AssemblyVersion": "0.4.13.2",
+    "AssemblyVersion": "0.4.14.0",
     "Description": "Pair with a friend and dress them up: glamour, dyes, Customize+ and Penumbra mods. Everything is temporary until they decide to keep it.",
     "Punchline": "Dress up your friends, live.",
     "RepoUrl": "https://github.com/voidseam/DressUpWFriends",
@@ -34,15 +34,15 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/voidseam/DressUpWFriends/releases/download/v0.4.13.2/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/voidseam/DressUpWFriends/releases/download/v0.4.13.2/latest.zip",
-    "LastUpdate": "1797643193"
+    "DownloadLinkInstall": "https://github.com/voidseam/DressUpWFriends/releases/download/v0.4.14.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/voidseam/DressUpWFriends/releases/download/v0.4.14.0/latest.zip",
+    "LastUpdate": "1797724776"
   },
   {
     "Author": "Ulasp",
     "Name": "Repository Manager",
     "InternalName": "RepoCleaner",
-    "AssemblyVersion": "0.1.1.0",
+    "AssemblyVersion": "0.1.2.0",
     "Description": "Shows which custom plugin repositories none of your installed plugins came from, and removes the ones you pick. Everything you remove is kept in a list, so you can find it or restore it later.",
     "Punchline": "Clean up the plugin repositories you no longer use.",
     "RepoUrl": "https://github.com/voidseam/RepoCleaner",
@@ -56,9 +56,9 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/voidseam/RepoCleaner/releases/download/v0.1.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/voidseam/RepoCleaner/releases/download/v0.1.1.0/latest.zip",
-    "LastUpdate": "1797707119"
+    "DownloadLinkInstall": "https://github.com/voidseam/RepoCleaner/releases/download/v0.1.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/voidseam/RepoCleaner/releases/download/v0.1.2.0/latest.zip",
+    "LastUpdate": "1797724776"
   },
   {
     "Author": "Ulasp",
